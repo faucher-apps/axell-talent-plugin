@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "axell-talent": {
+      "type": "http",
+      "url": "https://rtohmtetumwgbwxernpx.supabase.co/functions/v1/axell-ae-tools"
+    }
+  }
+}

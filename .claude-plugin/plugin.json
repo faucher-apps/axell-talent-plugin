@@ -1,0 +1,24 @@
+{
+  "name": "axell-for-ae-firms",
+  "displayName": "AXELL Talent for A/E Firms",
+  "version": "1.0.0",
+  "description": "Talent development tools for architecture and engineering firms, from AXELL Talent. Build a drafter-to-principal career ladder, find your team's real skill gaps and QA/QC bottlenecks, prep a growth conversation, and check a performance review for fairness. Works on its own, no AXELL Talent account needed.",
+  "author": {
+    "name": "AXELL Talent",
+    "url": "https://axell.app"
+  },
+  "homepage": "https://axell.app",
+  "keywords": [
+    "architecture",
+    "engineering",
+    "A/E",
+    "AEC",
+    "career ladder",
+    "skills matrix",
+    "talent development",
+    "performance review",
+    "professional development",
+    "licensure"
+  ],
+  "privacyPolicyUrl": "https://axell.app/privacy-policy/"
+}
