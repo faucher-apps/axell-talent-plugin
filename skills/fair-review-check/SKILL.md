@@ -19,7 +19,7 @@ Call **check_review_fairness** with review_text, plus ratings and the scale if t
 
 ## 3. Present the findings
 
-- Show the result as returned: verdict, ranked findings with suggested rewrites, and closing lines. You may restore the real names in your reply. Do not soften, drop or add findings, and never change or second guess a rating yourself.
+- Show the result as returned: verdict, ranked findings with suggested rewrites, and its notes. You may restore the real names in your reply. Do not soften, drop or add findings, and never change or second guess a rating yourself.
 - If the user asks for a clean version, apply only the tool's suggested fixes to their draft, keep their voice and ratings, and leave the placeholders that need real evidence, such as [specific project]. Never invent examples, projects or outcomes.
 - Offer one follow up in one line: produce the cleaned up version, or turn the gaps the review describes into a growth conversation.
 

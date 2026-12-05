@@ -23,7 +23,7 @@ Call **prep_growth_conversation** with current_role and observations (both requi
 
 ## 4. Present the plan
 
-- Show the plan as returned, with its sections and closing line. You may use the person's real name in your reply. Do not add gaps, verdicts or promises of your own.
+- Show the plan as returned, with its sections and notes. You may use the person's real name in your reply. Do not add gaps, verdicts or promises of your own.
 - Offer one follow up in one line: a short written development plan the employee can keep, or a check in agenda for 30 days out.
 
 ## If the tool does not answer

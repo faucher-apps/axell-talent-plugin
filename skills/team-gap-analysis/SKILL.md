@@ -25,7 +25,7 @@ Replace every person's name with initials or a placeholder (P1, P2) before calli
 
 ## 4. Present the result
 
-- Show the report as returned. You may put the real names back in place of the placeholders in your reply, since that happens only in this conversation. Do not change statuses, counts or findings, and keep the closing lines.
+- Show the report as returned. You may put the real names back in place of the placeholders in your reply, since that happens only in this conversation. Do not change statuses, counts or findings, and keep its notes (including that it was computed without AI).
 - If the tool lists roles or skills it could not match, map them to the closest ladder entry, tell the user how, and run it again once.
 - Offer one follow up in one line: prep a growth conversation for the person who is closest, export the readiness table as a spreadsheet, or build the firm's own ladder.
 

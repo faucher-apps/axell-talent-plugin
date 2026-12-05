@@ -22,7 +22,7 @@ If the user pasted an existing ladder or job descriptions, pass it as existing_m
 
 ## 3. Present the result
 
-- Show what the tool returns as it is: keep its sections, tables, wording and closing line. Do not reword its findings, add level descriptions of your own, or rewrite it in another framework.
+- Show what the tool returns as it is: keep its sections, tables, wording and notes. Do not reword its findings, add level descriptions of your own, or rewrite it in another framework.
 - After it, offer one follow up in one line: write the remaining skill descriptions, export the ladder as a spreadsheet, or run it against their team with the team gap analysis.
 
 ## If the tool does not answer
