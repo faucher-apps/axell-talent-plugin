@@ -1,6 +1,6 @@
 ---
 name: career-ladder
-description: Builds a career ladder for an architecture or engineering firm, from drafter or designer to principal, with the skills each role requires and observable descriptions of what "ready" looks like at every level. Use when someone asks to build, draft, rework or review a career ladder, career path, career track, job levels, role leveling, promotion criteria, skills matrix or competency framework for an A/E, AEC, architecture, engineering, MEP, structural, civil, interior design or BIM team, or asks for level descriptions for a single skill.
+description: Builds a skills-based career ladder for any company or team, from entry level to leadership, with the skills each role requires and observable descriptions of what "ready" looks like at every level, or turns existing job descriptions into one. Extra depth for architecture and engineering firms. Use when someone asks to build, draft, rework or review a career ladder, career path, career track, job levels, role leveling, promotion criteria, skills matrix or competency framework, to convert job descriptions into skills, or asks for level descriptions for a single skill, in any field (architecture, engineering, consulting, accounting, legal, IT, software, healthcare, marketing and similar).
 ---
 
 # Career ladder builder
@@ -11,14 +11,14 @@ Build the ladder with the AXELL Talent tools: **build_career_ladder** for a whol
 
 Ask at most **one** short round of questions, and only for what is missing. If the user has already said enough to start, call the tool.
 
-In priority order: discipline or department; their own role titles in order; firm or department size; whether there is a separate management or technical track; anything to emphasize (QA/QC, client facing work, BIM, licensure).
+In priority order: field, discipline or department; their own role titles in order; company or department size; whether there is a separate management or technical track; anything to emphasize (quality review, client facing work, a key tool, licensure or certification).
 
-If the user pasted an existing ladder or job descriptions, pass it as existing_material so the tool improves it rather than starting over. Remove people's names from it first.
+If the user pasted or uploaded an existing ladder or job descriptions, pass it as existing_material so the tool builds from it rather than starting over. This is how job descriptions become a skills-based ladder. Remove people's names from it first.
 
 ## 2. Call the tool
 
-- Whole ladder: call **build_career_ladder** with discipline (required) and whatever else you have.
-- One skill, or "write the rest" after a ladder: call **describe_skill_levels** once per skill, with the skill name, the discipline and the roles that use it.
+- Whole ladder: call **build_career_ladder** with discipline (required: the field, discipline or department) and whatever else you have.
+- One skill, or "write the rest" after a ladder: call **describe_skill_levels** once per skill, with the skill name, the field and the roles that use it.
 
 ## 3. Present the result
 

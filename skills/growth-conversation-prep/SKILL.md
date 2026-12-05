@@ -1,6 +1,6 @@
 ---
 name: growth-conversation-prep
-description: Prepares a supervisor for a growth, career, development or 1:1 conversation with someone at an architecture or engineering firm, built around the specific skills that separate their current role from the next one. Use when someone asks to prep a 1:1, career conversation, development conversation, stay interview, promotion conversation, "what should I tell them they need to work on", "how do I explain why they are not ready yet", or wants a development plan for a designer, drafter, engineer, project architect, project engineer, project manager or associate.
+description: Prepares a supervisor for a growth, career, development or 1:1 conversation with someone on their team, in any field, built around the specific skills that separate their current role from the next one. Use when someone asks to prep a 1:1, career conversation, development conversation, stay interview, promotion conversation, "what should I tell them they need to work on", "how do I explain why they are not ready yet", or wants a development plan for an employee moving toward their next role (for example a designer, engineer, analyst, consultant, developer, project manager or associate).
 ---
 
 # Growth conversation prep
@@ -9,9 +9,9 @@ Prepare the conversation with the AXELL Talent tool **prep_growth_conversation**
 
 ## 1. Gather the essentials
 
-You need the person's current role, the role they want next (or "not sure"), and what the supervisor has actually seen: recent projects, specific moments, feedback from others. Useful if available: specific strengths, skill ratings or known gaps, licensure status, and timing context (for example, just missed a promotion).
+You need the person's current role, the role they want next (or "not sure"), and what the supervisor has actually seen: recent work, specific moments, feedback from others. Useful if available: specific strengths, skill ratings or known gaps, license or certification status, and timing context (for example, just missed a promotion).
 
-If the user gives almost nothing, ask **one** question: "What role are they in, what do they want next, and what is one moment from a recent project that stood out, good or bad?" Then call the tool.
+If the user gives almost nothing, ask **one** question: "What role are they in, what do they want next, and what is one moment from their recent work that stood out, good or bad?" Then call the tool.
 
 ## 2. Keep the person anonymous
 

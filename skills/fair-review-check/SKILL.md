@@ -1,6 +1,6 @@
 ---
 name: fair-review-check
-description: Checks a draft performance review, self-review, peer feedback or promotion write-up for fairness, evidence and clarity before it is delivered, and suggests specific rewrites. Use when someone pastes or uploads a review, evaluation, appraisal, feedback, ratings or promotion recommendation and asks to check it, make it fairer, make it more specific, remove bias, tighten it, see if ratings match the comments, or "is this review OK to send", especially at an architecture, engineering or AEC firm.
+description: Checks a draft performance review, self-review, peer feedback or promotion write-up for fairness, evidence and clarity before it is delivered, and suggests specific rewrites. Use when someone pastes or uploads a review, evaluation, appraisal, feedback, ratings or promotion recommendation and asks to check it, make it fairer, make it more specific, remove bias, tighten it, see if ratings match the comments, or "is this review OK to send", in any field.
 ---
 
 # Fair review check
