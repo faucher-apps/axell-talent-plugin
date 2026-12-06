@@ -20,5 +20,9 @@
     "architecture",
     "engineering"
   ],
-  "privacyPolicyUrl": "https://axell.app/privacy-policy/"
+  "privacyPolicyUrl": "https://axell.app/privacy-policy/",
+  "repository": "https://github.com/faucher-apps/axell-talent-plugin",
+  "documentationUrl": "https://github.com/faucher-apps/axell-talent-plugin#readme",
+  "supportUrl": "https://github.com/faucher-apps/axell-talent-plugin/issues",
+  "termsOfServiceUrl": "https://axell.app/terms-and-conditions/"
 }
