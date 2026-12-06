@@ -1,6 +1,6 @@
 ---
 name: growth-conversation-prep
-description: Prepares a supervisor for a growth, career, development or 1:1 conversation with someone on their team, in any field, built around the specific skills that separate their current role from the next one. Use when someone asks to prep a 1:1, career conversation, development conversation, stay interview, promotion conversation, "what should I tell them they need to work on", "how do I explain why they are not ready yet", or wants a development plan for an employee moving toward their next role (for example a designer, engineer, analyst, consultant, developer, project manager or associate).
+description: Prepares a supervisor for a growth, career, development or 1:1 conversation with someone on their team, in any field, built around the specific skills that separate their current role from the next one. Use when someone asks to prep a 1:1, career conversation, development conversation, stay interview, promotion conversation, "what should I tell them they need to work on", "how do I talk about timing when they ask about promotion", or wants a development plan for an employee moving toward their next role (for example a designer, engineer, analyst, consultant, developer, project manager or associate).
 ---
 
 # Growth conversation prep
@@ -23,7 +23,7 @@ Call **prep_growth_conversation** with current_role and observations (both requi
 
 ## 4. Present the plan
 
-- Show the plan as returned, with its sections and notes. You may use the person's real name in your reply. Do not add gaps, verdicts or promises of your own.
+- Show the plan as returned, with its sections and notes. You may use the person's real name in your reply. Do not add gaps, verdicts or promises of your own, and never give the person a score, rating, rank or ready verdict: the plan coaches the conversation and the supervisor decides.
 - Offer one follow up in one line: a short written development plan the employee can keep, or a check in agenda for 30 days out.
 
 ## If the tool does not answer
