@@ -1,6 +1,6 @@
 # AXELL Talent
 
-Skills-first talent development tools from [AXELL Talent](https://axell.app), for any company whose work rests on skills and judgment: architecture and engineering, consulting, accounting, law, IT, healthcare and more. Free to use, and no AXELL Talent account needed.
+Skills-first talent development tools from [AXELL Talent](https://axell.app), for any skills-based or knowledge-based company, in any professional field: consulting, accounting, law, IT, healthcare, architecture and engineering, and more. Free to use, and no AXELL Talent account needed.
 
 Most firms run their work with rigor and grow their people on instinct. These tools bring the same structure to development: clear roles, observable skill levels, and evidence instead of impressions.
 
@@ -8,10 +8,10 @@ Most firms run their work with rigor and grow their people on instinct. These to
 
 | Ask Claude something like | What you get |
 |---|---|
-| "Build a career ladder for our MEP department, Engineer I to Principal." or "Turn these five job descriptions into a skills-based ladder." | Roles in order, a skills matrix with the level each role requires, full level descriptions for the key skills, readiness signals, and notes for leadership. |
+| "Turn these five job descriptions into a skills-based ladder." or "Build a career ladder for our consulting team, Analyst to Partner." | Roles in order, a skills matrix with the level each role requires, full level descriptions for the key skills, readiness signals, and notes for leadership. |
 | "Write the four levels for client communication." | Observable Aware, Functional, Responsible and Accountable descriptions for one skill, or improvements to the ones you have. |
 | "Here's my team's skills spreadsheet. Where are our gaps before promotion season?" | The team picture: how many people meet their next role, the skills holding people back, and where key skills like quality review rest on too few people. |
-| "Prep my 1:1 with a Designer II who wants to be a Project Architect." | A one-page plan: the two or three gaps that matter, what to say, and development moves for the next 90 days. |
+| "Prep my 1:1 with a Senior Analyst who wants to be a Manager." | A one-page plan: the two or three gaps that matter, what to say, and development moves for the next 90 days. |
 | "Check this review before I send it." | Findings ranked Must fix, Should fix and Worth a look, with suggested rewrites, and whether each rating is backed by evidence. |
 
 The tools work together: build a ladder, run your team against it, then prep the conversations it points to.
@@ -29,7 +29,7 @@ Every tool uses AXELL Talent's proficiency scale. A level is defined by what the
 
 - **Supervisors decide.** The tools organize evidence and suggest wording. They never assign ratings or make promotion, pay or performance decisions.
 - **No AI grades your people.** The team gap analysis is plain arithmetic on the ratings you provide, and it reports team totals only: it never rates, ranks or names an individual. Person-by-person readiness, with each supervisor deciding, is done in the [AXELL Talent app](https://axell.app).
-- **Speaks your field.** The tools write in your company's own roles and vocabulary. Architecture and engineering firms get extra depth: built-in ladders, QA/QC and coordination, and the AXP, ARE, FE and PE licensure paths.
+- **Speaks your field.** The tools write in your company's own roles and vocabulary, and treat licenses and certifications as role requirements, never as skill levels. Some fields get built-in starting ladders and licensure guidance, such as architecture and engineering.
 
 ## What this plugin sends, and where
 
@@ -48,7 +48,7 @@ License, certification and continuing education details are general guidance. Al
 
 ## About AXELL Talent
 
-AXELL Talent is a skills-first development engine, built first for architecture and engineering firms. It maps your real roles and skills from entry level to leadership, gathers skill-specific feedback from the people each person actually works with, connects every validated gap to targeted development, and shows team readiness over time. Supervisors validate every skill; AI gathers the evidence.
+AXELL Talent is a skills-first development engine for skills-based and knowledge-based companies. It maps your real roles and skills from entry level to leadership, gathers skill-specific feedback from the people each person actually works with, connects every validated gap to targeted development, and shows team readiness over time. Supervisors validate every skill; AI gathers the evidence.
 
 Learn more at [axell.app](https://axell.app).
 

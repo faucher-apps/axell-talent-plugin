@@ -1,8 +1,8 @@
 {
   "name": "axell-talent",
   "displayName": "AXELL Talent",
-  "version": "1.0.1",
-  "description": "Skills-first talent development tools from AXELL Talent, for any company built on skills and judgment, with extra depth for architecture and engineering firms. Turn job descriptions into a skills-based career ladder, see your team's skill gaps and bottlenecks, prep a growth conversation, and check a performance review for fairness. Works on its own, no AXELL Talent account needed.",
+  "version": "1.0.2",
+  "description": "Skills-first talent development tools from AXELL Talent, for any skills-based or knowledge-based company, in any professional field. Turn job descriptions into a skills-based career ladder, see your team's skill gaps and bottlenecks, prep a growth conversation, and check a performance review for fairness. Works on its own, no AXELL Talent account needed.",
   "author": {
     "name": "AXELL Talent",
     "url": "https://axell.app"
@@ -16,6 +16,7 @@
     "talent development",
     "performance review",
     "professional development",
+    "knowledge work",
     "professional services",
     "architecture",
     "engineering"
